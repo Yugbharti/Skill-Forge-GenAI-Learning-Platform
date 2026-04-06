@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root, .theme-forest {
+  --color-green: #4ade80;
+  --color-darkGreen: #166534;
+  --color-dirt: #8B4513;
+  --color-wood: #A0522D;
+  --color-stone: #7f8c8d;
+  --color-darkStone: #2d3436;
+  --color-gold: #f1c40f;
+  --color-exp: #2ecc71;
+  --color-obsidian: #111218;
+}
+.theme-nether {
+  --color-green: #f87171;
+  --color-darkGreen: #991b1b;
+  --color-dirt: #3f0909;
+  --color-wood: #7f1d1d;
+  --color-stone: #1c1917;
+  --color-darkStone: #0a0a0a;
+  --color-gold: #fb923c;
+  --color-exp: #ea580c;
+  --color-obsidian: #2a0404;
+}
+.theme-ocean {
+  --color-green: #38bdf8;
+  --color-darkGreen: #0369a1;
+  --color-dirt: #fde047;
+  --color-wood: #d97706;
+  --color-stone: #0ea5e9;
+  --color-darkStone: #082f49;
+  --color-gold: #fcd34d;
+  --color-exp: #0284c7;
+  --color-obsidian: #042f2e;
+}
+.theme-desert {
+  --color-green: #fde047;
+  --color-darkGreen: #b45309;
+  --color-dirt: #fef08a;
+  --color-wood: #d97706;
+  --color-stone: #fed7aa;
+  --color-darkStone: #7c2d12;
+  --color-gold: #fbbf24;
+  --color-exp: #fb923c;
+  --color-obsidian: #451a03;
+}
+
+@layer utilities {
+  .pixel-panel {
+    @apply bg-white dark:bg-mc-darkStone border-4 border-gray-800 shadow-pixel-light dark:shadow-pixel-dark;
+    image-rendering: pixelated;
+  }
+  
+  .pixel-btn {
+    @apply bg-mc-gold dark:bg-mc-wood text-black dark:text-white border-4 border-gray-900 shadow-pixel-light dark:shadow-pixel-dark font-pixel text-xs uppercase transition-transform active:translate-y-1 active:translate-x-1 active:shadow-none hover:brightness-110;
+  }
+
+  .pixel-btn-primary {
+    @apply bg-mc-green dark:bg-mc-darkGreen text-black dark:text-white border-4 border-gray-900 shadow-pixel-light dark:shadow-pixel-dark font-pixel text-xs uppercase transition-transform active:translate-y-1 active:translate-x-1 active:shadow-none hover:brightness-110;
+  }
+
+  .pixel-input {
+    @apply bg-gray-50 dark:bg-mc-obsidian border-4 border-gray-400 dark:border-gray-700 shadow-pixel-inset font-vt323 text-xl px-4 py-2 focus:outline-none focus:shadow-pixel-focus transition-all text-gray-900 dark:text-gray-100;
+  }
+}
+
+body {
+  background-image: radial-gradient(rgba(0,0,0,0.1) 2px, transparent 2px);
+  background-size: 20px 20px;
+}
+
+.dark body {
+  background-image: radial-gradient(rgba(255,255,255,0.03) 2px, transparent 2px);
+}
